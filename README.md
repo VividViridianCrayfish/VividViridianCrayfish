@@ -1,16 +1,17 @@
-## Hi there 👋
+# Sup, I'm VividViridianCrayfish
 
-<!--
-**VividViridianCrayfish/VividViridianCrayfish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer · Building tools I wish existed
 
-Here are some ideas to get you started:
+Hey there 🍃 ML engineer • native Hebrew, learning Spanish • calligraphy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Conversational Turkish
+
+**About me:** Software engineer · C#.
+
+**Tech I use:** TypeScript, React & Node.js, Haskell, SQL, Scala, Python & PyTorch
+
+Thanks for reading — feel free to look around.
+
+---
+
+_There are only two hard things in computer science: cache invalidation and naming things. — Phil Karlton_
